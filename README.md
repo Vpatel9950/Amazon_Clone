@@ -1,46 +1,65 @@
-# Getting Started with Create React App
+# Amazon UI Clone - React Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fully functional Amazon-like e-commerce frontend built with React, TypeScript, and Tailwind CSS.
 
-## Available Scripts
+## Features Implemented
 
-In the project directory, you can run:
+### ✅ Core Requirements (100 marks)
+1. **Homepage Product Listing** (10 marks)
+   - Product cards with images, title, price, rating
+   - Search and filter functionality
+   - Category and price range filters
 
-### `npm start`
+2. **Product Detail Page** (10 marks)
+   - Detailed product view with large images
+   - Product description and features
+   - "Add to Cart" functionality
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+3. **Cart Page** (15 marks)
+   - Displays all added items
+   - Quantity control (+/- buttons)
+   - Remove items option
+   - Real-time price calculation
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+4. **Checkout Page** (10 marks)
+   - Multi-step checkout process
+   - Shipping address form
+   - Payment method selection
+   - Order summary
 
-### `npm test`
+5. **User Authentication** (15 marks)
+   - Sign up and login forms
+   - LocalStorage-based authentication
+   - Protected routes for checkout
+   - Conditional rendering based on auth state
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+6. **Routing with React Router** (5 marks)
+   - / → Homepage
+   - /product/:id → Product Detail
+   - /cart → Shopping Cart
+   - /checkout → Checkout
+   - /login → Authentication
 
-### `npm run build`
+7. **Global State Management** (10 marks)
+   - Context API + useReducer for cart
+   - Context API for authentication
+   - LocalStorage persistence
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+8. **Responsive Design** (10 marks)
+   - Mobile-first approach
+   - Fully responsive layout
+   - Tailwind CSS for styling
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+9. **Code Structure & Quality** (5 marks)
+   - Clean component architecture
+   - TypeScript for type safety
+   - Reusable components
+   - Proper file organization
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### ✅ Bonus Features (10 marks)
+- **Product Filtering** (by category, price range, rating)
+- **Search with Debounce** (300ms delay)
+- **LocalStorage Persistence** (cart and user data)
+- **Dark Mode** (theme toggle with system preference)
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Project Structure
